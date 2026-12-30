@@ -143,6 +143,8 @@ Everything the player sees is in English. The code, its comments and the detaile
 | `web/` | Web page of the browser version |
 | `modeles/`, `cartes/`, `sons/`, `polices/`, `interface/` | Converted game files, see [THIRD_PARTY.md](THIRD_PARTY.md) |
 
+Working with an AI assistant? Give it [AGENTS.md](AGENTS.md) first.
+
 A character is a sheet in `coeur/loufoques.gd` plus a recipe in `vue/silhouettes.gd`, which says what to stretch and what to put on it.
 
 ## Credits
