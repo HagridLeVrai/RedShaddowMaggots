@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "w_cigarette_case_w_cigarette_case": {
+   "rouge": "textures/v_cigarette_case_v_cigarette_case.jpg",
+   "bleu": "textures/v_cigarette_case_v_cigarette_case.jpg",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 6.0,
+   "exposant": 25.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

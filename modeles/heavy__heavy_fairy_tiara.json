@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "heavy_fairy_tiara_heavy_fairy_tiara": {
+   "rouge": "textures/heavy_heavy_fairy_tiara_fba6bb.png",
+   "bleu": "textures/heavy_heavy_fairy_tiara_aae0f7.png",
+   "degrade": null,
+   "oeil": false,
+   "phong": 6.0,
+   "exposant": 5.0,
+   "lisere": 12.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

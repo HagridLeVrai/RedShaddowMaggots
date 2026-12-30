@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "skull_horns_b_skull_horn_b": {
+   "rouge": "textures/all_class_skull_horn_b_575d5d.jpg",
+   "bleu": "textures/all_class_skull_horn_b_575d5d.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.2,
+   "exposant": 1.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

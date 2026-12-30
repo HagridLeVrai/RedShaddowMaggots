@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "c_wrench_c_wrench": {
+   "rouge": "textures/c_wrench_c_wrench.jpg",
+   "bleu": "textures/c_wrench_c_wrench.jpg",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 5.0,
+   "exposant": 15.0,
+   "lisere": 0.25,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

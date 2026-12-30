@@ -1,0 +1,34 @@
+{
+ "matieres": {
+  "sentry1_heavy_sentry1": {
+   "rouge": "textures/sentry1_sentry1.png",
+   "bleu": "textures/sentry1_sentry1_blue.png",
+   "degrade": "textures/sentry1_sentry1_lightwarp.png",
+   "oeil": false,
+   "phong": 10.0,
+   "exposant": 25.0,
+   "lisere": 1.5,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": true
+  },
+  "sentry1_heavy_toolbox_red": {
+   "rouge": "textures/toolbox_toolbox_red.jpg",
+   "bleu": "textures/toolbox_toolbox_blue.jpg",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 25.0,
+   "exposant": 25.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

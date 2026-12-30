@@ -1,0 +1,79 @@
+{
+ "matieres": {
+  "sniper_sniper_red": {
+   "rouge": "textures/sniper_sniper_red_b2b2b2.jpg",
+   "bleu": "textures/sniper_sniper_blue_a6a6b2.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "sniper_sniper_lens": {
+   "rouge": "textures/sniper_sniper_lens.png",
+   "bleu": "textures/sniper_sniper_lens.png",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": true,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "sniper_eyeball_l": {
+   "rouge": "textures/shared_eye-iris-blue.png",
+   "bleu": "textures/shared_eye-iris-blue.png",
+   "degrade": "textures/shared_eye_lightwarp.png",
+   "oeil": true,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "sniper_sniper_head_red": {
+   "rouge": "textures/sniper_sniper_head.jpg",
+   "bleu": "textures/sniper_sniper_head.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "sniper_eyeball_r": {
+   "rouge": "textures/shared_eye-iris-blue.png",
+   "bleu": "textures/shared_eye-iris-blue.png",
+   "degrade": "textures/shared_eye_lightwarp.png",
+   "oeil": true,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

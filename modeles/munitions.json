@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "ammopack_medium_ammo_box2": {
+   "rouge": "textures/items_ammo_box2.png",
+   "bleu": "textures/items_ammo_box2.png",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": true
+  }
+ }
+}

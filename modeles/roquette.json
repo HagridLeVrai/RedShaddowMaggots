@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "w_rocket_w_rocket01": {
+   "rouge": "textures/w_rocketlauncher_w_rocket01.png",
+   "bleu": "textures/w_rocketlauncher_w_rocket01.png",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 10.0,
+   "exposant": 25.0,
+   "lisere": 0.25,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

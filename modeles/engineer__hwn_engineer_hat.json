@@ -1,0 +1,34 @@
+{
+ "matieres": {
+  "hwn_engineer_hat_hwn_engineer_hat": {
+   "rouge": "textures/engineer_hwn_engineer_hat.jpg",
+   "bleu": "textures/engineer_hwn_engineer_hat.jpg",
+   "degrade": "textures/demo_hwn_demo_lightwarp.png",
+   "oeil": false,
+   "phong": 0.5,
+   "exposant": 4.0,
+   "lisere": 0.5,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "hwn_engineer_hat_hwn_engineer_hat_eye": {
+   "rouge": "textures/engineer_hwn_engineer_hat.png",
+   "bleu": "textures/engineer_hwn_engineer_hat_blue.png",
+   "degrade": "textures/engineer_hwn_engineer_warp.png",
+   "oeil": false,
+   "phong": 3.0,
+   "exposant": 15.0,
+   "lisere": 4.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": true
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "c_shotgun_c_shotgun": {
+   "rouge": "textures/c_shotgun_c_shotgun.jpg",
+   "bleu": "textures/c_shotgun_c_shotgun.jpg",
+   "degrade": "textures/lightwarps_softened_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 2.5,
+   "exposant": 20.0,
+   "lisere": 2.25,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

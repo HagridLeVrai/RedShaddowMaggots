@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "safe_safe": {
+   "rouge": "textures/props_spytech_safe.jpg",
+   "bleu": "textures/props_spytech_safe.jpg",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 3.0,
+   "exposant": 30.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

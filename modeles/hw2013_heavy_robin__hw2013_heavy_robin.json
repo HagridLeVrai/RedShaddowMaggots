@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "hw2013_heavy_robin_hw2013_heavy_robin": {
+   "rouge": "textures/hw2013_heavy_robin_hw2013_heavy_robin_color.jpg",
+   "bleu": "textures/hw2013_heavy_robin_hw2013_heavy_robin_blue_color.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 4.0,
+   "exposant": 50.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "kitchen_stove_kitchen_stove": {
+   "rouge": "textures/props_forest_kitchen_stove.jpg",
+   "bleu": "textures/props_forest_kitchen_stove.jpg",
+   "degrade": null,
+   "oeil": false,
+   "phong": 5.0,
+   "exposant": 15.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

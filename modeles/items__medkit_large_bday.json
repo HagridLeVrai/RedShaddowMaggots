@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "medkit_large_bday_medkit_birthday": {
+   "rouge": "textures/items_medkit_birthday.png",
+   "bleu": "textures/items_medkit_birthday.png",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": true
+  }
+ }
+}

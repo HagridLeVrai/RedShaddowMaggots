@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "hwn_soldier_misc1_hwn_soldier_misc1": {
+   "rouge": "textures/soldier_hwn_soldier_misc1.jpg",
+   "bleu": "textures/soldier_hwn_soldier_misc1.jpg",
+   "degrade": "textures/soldier_hwn_soldier_lightwarp.png",
+   "oeil": false,
+   "phong": 1.0,
+   "exposant": 10.0,
+   "lisere": 15.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "pyro_pyro_red": {
+   "rouge": "textures/pyro_pyro_red.jpg",
+   "bleu": "textures/pyro_pyro_blue_bfbfb2.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 1.0,
+   "exposant": 15.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

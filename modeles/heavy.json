@@ -1,0 +1,79 @@
+{
+ "matieres": {
+  "heavy_heavy_head_red": {
+   "rouge": "textures/hvyweapon_heavy_head.jpg",
+   "bleu": "textures/hvyweapon_heavy_head.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "heavy_eyeball_r": {
+   "rouge": "textures/shared_eye-iris-blue.png",
+   "bleu": "textures/shared_eye-iris-blue.png",
+   "degrade": "textures/shared_eye_lightwarp.png",
+   "oeil": true,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "heavy_eyeball_l": {
+   "rouge": "textures/shared_eye-iris-blue.png",
+   "bleu": "textures/shared_eye-iris-blue.png",
+   "degrade": "textures/shared_eye_lightwarp.png",
+   "oeil": true,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "heavy_hvyweapon_red": {
+   "rouge": "textures/hvyweapon_hvyweapon_red_cccccc.jpg",
+   "bleu": "textures/hvyweapon_hvyweapon_blue_cccccc.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "heavy_hvyweapon_red_sheen": {
+   "rouge": "textures/hvyweapon_hvyweapon_red_cccccc.jpg",
+   "bleu": "textures/hvyweapon_hvyweapon_blue_cccccc.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

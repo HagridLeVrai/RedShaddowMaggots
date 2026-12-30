@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "c_stickybomb_launcher_c_stickybomb_launcher": {
+   "rouge": "textures/c_stickybomb_launcher_c_stickybomb_launcher.jpg",
+   "bleu": "textures/c_stickybomb_launcher_c_stickybomb_launcher.jpg",
+   "degrade": "textures/lightwarps_softened_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 2.5,
+   "exposant": 20.0,
+   "lisere": 3.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

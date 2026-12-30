@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "c_minigun_c_minigun": {
+   "rouge": "textures/c_minigun_c_minigun.jpg",
+   "bleu": "textures/c_minigun_c_minigun.jpg",
+   "degrade": "textures/lightwarps_softened_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 4.0,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

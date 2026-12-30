@@ -1,0 +1,34 @@
+{
+ "matieres": {
+  "bot_heavy_boss_heavy_bot_red": {
+   "rouge": "textures/heavy_heavy_bot_red.jpg",
+   "bleu": "textures/heavy_heavy_bot_blue.jpg",
+   "degrade": "textures/lightwarps_robot_lightwarp.png",
+   "oeil": false,
+   "phong": 4.0,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "bot_heavy_boss_heavy_bot_head": {
+   "rouge": "textures/heavy_heavy_bot_head.png",
+   "bleu": "textures/heavy_heavy_bot_head.png",
+   "degrade": "textures/lightwarps_robot_lightwarp.png",
+   "oeil": false,
+   "phong": 2.0,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": true
+  }
+ }
+}

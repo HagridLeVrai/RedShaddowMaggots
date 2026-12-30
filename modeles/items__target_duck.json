@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "target_duck_target_duck": {
+   "rouge": "textures/items_target_duck.png",
+   "bleu": "textures/items_target_duck_ghost.png",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 1.0,
+   "exposant": 115.0,
+   "lisere": 3.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": true
+  }
+ }
+}

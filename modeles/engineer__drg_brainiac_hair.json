@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "drg_brainiac_hair_drg_brainiac_hair": {
+   "rouge": "textures/engineer_drg_brainiac_hair.jpg",
+   "bleu": "textures/engineer_drg_brainiac_hair.jpg",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

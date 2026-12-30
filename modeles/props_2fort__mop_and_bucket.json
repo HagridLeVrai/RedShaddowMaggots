@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "mop_and_bucket_mop_and_bucket01": {
+   "rouge": "textures/props_2fort_mop_and_bucket01.jpg",
+   "bleu": "textures/props_2fort_mop_and_bucket01.jpg",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.125,
+   "exposant": 10.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

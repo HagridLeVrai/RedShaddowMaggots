@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "c_flamethrower_c_flamethrower": {
+   "rouge": "textures/c_flamethrower_c_flamethrower.jpg",
+   "bleu": "textures/c_flamethrower_c_flamethrower_blue.jpg",
+   "degrade": "textures/lightwarps_softened_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 5.0,
+   "exposant": 20.0,
+   "lisere": 2.5,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

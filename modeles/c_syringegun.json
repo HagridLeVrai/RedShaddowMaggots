@@ -1,0 +1,34 @@
+{
+ "matieres": {
+  "c_syringegun_c_syringegun": {
+   "rouge": "textures/c_items_c_syringegun.jpg",
+   "bleu": "textures/c_items_c_syringegun_blue.jpg",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 5.0,
+   "exposant": 25.0,
+   "lisere": 0.25,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "c_syringegun_c_syringegun_glass": {
+   "rouge": "textures/c_items_c_syringegun_glass.png",
+   "bleu": "textures/c_items_c_syringegun_glass.png",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": true,
+   "additif": true,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

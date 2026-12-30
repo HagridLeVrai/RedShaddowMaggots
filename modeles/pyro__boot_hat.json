@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "boot_hat_boot_hat": {
+   "rouge": "textures/pyro_boot_hat.jpg",
+   "bleu": "textures/pyro_boot_hat.jpg",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 0.25,
+   "exposant": 3.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

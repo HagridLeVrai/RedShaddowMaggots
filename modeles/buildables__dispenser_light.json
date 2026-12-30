@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "dispenser_light_dispenser": {
+   "rouge": "textures/dispenser_dispenser.jpg",
+   "bleu": "textures/dispenser_dispenser_blue.jpg",
+   "degrade": "textures/sentry1_sentry1_lightwarp.png",
+   "oeil": false,
+   "phong": 10.0,
+   "exposant": 25.0,
+   "lisere": 1.5,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

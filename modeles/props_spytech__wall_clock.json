@@ -1,0 +1,34 @@
+{
+ "matieres": {
+  "wall_clock_wall_clock": {
+   "rouge": "textures/props_spytech_wall_clock.png",
+   "bleu": "textures/props_spytech_wall_clock.png",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "wall_clock_wall_clock_glass": {
+   "rouge": "textures/props_spytech_wall_clock_glass.png",
+   "bleu": "textures/props_spytech_wall_clock_glass.png",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": true,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": true,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

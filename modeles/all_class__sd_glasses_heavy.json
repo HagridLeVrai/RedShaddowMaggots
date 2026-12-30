@@ -1,0 +1,34 @@
+{
+ "matieres": {
+  "sd_glasses_heavy_sd_glasses": {
+   "rouge": "textures/all_class_sd_glasses_41372d.jpg",
+   "bleu": "textures/all_class_sd_glasses_41372d.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 5.0,
+   "exposant": 15.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "sd_glasses_heavy_sd_glasses_glass": {
+   "rouge": "textures/all_class_sd_glasses.jpg",
+   "bleu": "textures/all_class_sd_glasses.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 4.0,
+   "exposant": 0.1,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

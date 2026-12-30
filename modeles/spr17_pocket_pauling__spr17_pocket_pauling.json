@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "spr17_pocket_pauling_spr17_pocket_pauling": {
+   "rouge": "textures/spr17_pocket_pauling_spr17_pocket_pauling_color.jpg",
+   "bleu": "textures/spr17_pocket_pauling_spr17_pocket_pauling_blue_color.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 5.0,
+   "exposant": 25.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

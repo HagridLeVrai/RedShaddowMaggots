@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "tv001_tv001": {
+   "rouge": "textures/props_spytech_tv001.jpg",
+   "bleu": "textures/props_spytech_tv001.jpg",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.5,
+   "exposant": 10.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

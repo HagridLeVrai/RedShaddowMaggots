@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "lamp002_lamp002": {
+   "rouge": "textures/props_farm_lamp002.png",
+   "bleu": "textures/props_farm_lamp002_skin1.png",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": true,
+   "lumineux": false,
+   "braise": true
+  }
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "matieres": {
+  "urinejar_c_urinejar_cap": {
+   "rouge": "textures/c_items_c_urinejar_cap.jpg",
+   "bleu": "textures/c_items_c_urinejar_cap.jpg",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 1.0,
+   "exposant": 25.0,
+   "lisere": 0.25,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "urinejar_c_urinejar_glass": {
+   "rouge": "textures/c_items_c_urinejar_glass.png",
+   "bleu": "textures/c_items_c_urinejar_glass.png",
+   "degrade": "textures/lightwarps_jarate_lightwarp.png",
+   "oeil": false,
+   "phong": 6.0,
+   "exposant": 65.0,
+   "lisere": 2.0,
+   "melange": true,
+   "additif": true,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "urinejar_c_urinejar_urine": {
+   "rouge": "textures/c_items_c_urinejar_urine.png",
+   "bleu": "textures/c_items_c_urinejar_urine.png",
+   "degrade": "textures/lightwarps_jarate_lightwarp.png",
+   "oeil": false,
+   "phong": 1.0,
+   "exposant": 50.0,
+   "lisere": 0.25,
+   "melange": true,
+   "additif": true,
+   "decoupe": false,
+   "deux_faces": true,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

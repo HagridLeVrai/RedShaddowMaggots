@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "cactus01_cactus01": {
+   "rouge": "textures/props_foliage_cactus01.jpg",
+   "bleu": "textures/props_foliage_cactus01.jpg",
+   "degrade": "textures/props_foliage_cactus01_lightwarp.png",
+   "oeil": false,
+   "phong": 0.1,
+   "exposant": 8.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

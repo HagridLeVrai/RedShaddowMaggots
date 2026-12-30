@@ -1,0 +1,49 @@
+{
+ "matieres": {
+  "demo_demoman_red": {
+   "rouge": "textures/demo_demoman_red_b2b2b2.jpg",
+   "bleu": "textures/demo_demoman_blue_b2b2b2.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "demo_demoman_head_red": {
+   "rouge": "textures/demo_demoman_head.jpg",
+   "bleu": "textures/demo_demoman_head.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 10.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "demo_eyeball_r": {
+   "rouge": "textures/shared_eye-iris-brown.png",
+   "bleu": "textures/shared_eye-iris-brown.png",
+   "degrade": "textures/shared_eye_lightwarp.png",
+   "oeil": true,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

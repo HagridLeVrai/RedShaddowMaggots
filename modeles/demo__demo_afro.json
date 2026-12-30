@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "demo_afro_demo_afro": {
+   "rouge": "textures/demo_demo_afro_25211d.png",
+   "bleu": "textures/demo_demo_afro_blue_25211d.png",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.05,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "archimedes_archimedes_blood": {
+   "rouge": "textures/medic_archimedes_blood.jpg",
+   "bleu": "textures/medic_archimedes.jpg",
+   "degrade": null,
+   "oeil": false,
+   "phong": 3.0,
+   "exposant": 30.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

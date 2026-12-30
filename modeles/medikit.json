@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "medkit_medium_medkit": {
+   "rouge": "textures/items_medkit.png",
+   "bleu": "textures/items_medkit.png",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": true
+  }
+ }
+}

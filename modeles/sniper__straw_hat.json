@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "straw_hat_straw_hat": {
+   "rouge": "textures/sniper_straw_hat.jpg",
+   "bleu": "textures/sniper_straw_hat.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.0,
+   "exposant": 25.0,
+   "lisere": 0.65,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

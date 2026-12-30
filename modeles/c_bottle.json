@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "c_bottle_v_bottle": {
+   "rouge": "textures/v_bottle_v_bottle.jpg",
+   "bleu": "textures/v_bottle_v_bottle.jpg",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 20.0,
+   "exposant": 60.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

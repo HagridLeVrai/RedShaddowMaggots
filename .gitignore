@@ -1,0 +1,15 @@
+# Godot
+.godot/
+*.tmp
+*.translation
+
+# Python
+__pycache__/
+/venv/
+
+# Exports and source files taken from the game
+/build/
+/tf-files/
+*.exe
+*.pck
+*.zip

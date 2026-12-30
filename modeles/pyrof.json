@@ -1,0 +1,79 @@
+{
+ "matieres": {
+  "female_pyro_pyro_female_red": {
+   "rouge": "textures/pyro_female_pyro_female_red.jpg",
+   "bleu": "textures/pyro_female_pyro_female_blue.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.9,
+   "exposant": 20.0,
+   "lisere": 0.5,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "female_pyro_pyro_head_high": {
+   "rouge": "textures/pyro_female_pyro_head_high.jpg",
+   "bleu": "textures/pyro_female_pyro_head_high.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.6,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "female_pyro_pyro_grenade": {
+   "rouge": "textures/pyro_female_pyro_grenade.jpg",
+   "bleu": "textures/pyro_female_pyro_grenade_blue.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 10.0,
+   "lisere": 0.5,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "female_pyro_pyro_tank": {
+   "rouge": "textures/pyro_female_pyro_tank.jpg",
+   "bleu": "textures/pyro_female_pyro_tank.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.6,
+   "exposant": 10.0,
+   "lisere": 0.5,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "female_pyro_pyro_glove_red": {
+   "rouge": "textures/pyro_female_pyro_glove_red_bfbfb2.jpg",
+   "bleu": "textures/pyro_female_pyro_glove_red_bfbfb2.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.2,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

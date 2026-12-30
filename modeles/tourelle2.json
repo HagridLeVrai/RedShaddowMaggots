@@ -1,0 +1,34 @@
+{
+ "matieres": {
+  "sentry2_sentry1": {
+   "rouge": "textures/sentry1_sentry1.png",
+   "bleu": "textures/sentry1_sentry1_blue.png",
+   "degrade": "textures/sentry1_sentry1_lightwarp.png",
+   "oeil": false,
+   "phong": 10.0,
+   "exposant": 25.0,
+   "lisere": 1.5,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": true
+  },
+  "sentry2_sentry2": {
+   "rouge": "textures/sentry2_sentry2.png",
+   "bleu": "textures/sentry2_sentry2_blue.png",
+   "degrade": "textures/sentry1_sentry1_lightwarp.png",
+   "oeil": false,
+   "phong": 10.0,
+   "exposant": 25.0,
+   "lisere": 1.5,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": true
+  }
+ }
+}

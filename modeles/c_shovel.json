@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "c_shovel_c_shovel": {
+   "rouge": "textures/c_items_c_shovel.jpg",
+   "bleu": "textures/c_items_c_shovel.jpg",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 5.0,
+   "exposant": 25.0,
+   "lisere": 0.25,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "mtp_bubble_wand_mtp_bubble_wand": {
+   "rouge": "textures/pyro_mtp_bubble_wand_9d0f26.png",
+   "bleu": "textures/pyro_mtp_bubble_wand_2a66a3.png",
+   "degrade": null,
+   "oeil": false,
+   "phong": 1.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

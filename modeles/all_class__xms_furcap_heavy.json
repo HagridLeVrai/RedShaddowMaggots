@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "xms_furcap_heavy_xms_allclass_furcap": {
+   "rouge": "textures/all_class_xms_allclass_furcap_a07163.jpg",
+   "bleu": "textures/all_class_xms_allclass_furcap_694d3a.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.05,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

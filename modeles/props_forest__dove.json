@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "dove_dove": {
+   "rouge": "textures/props_forest_dove.png",
+   "bleu": "textures/props_forest_dove.png",
+   "degrade": null,
+   "oeil": false,
+   "phong": 1.0,
+   "exposant": 30.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

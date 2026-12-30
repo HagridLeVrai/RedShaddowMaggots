@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "telephone001_telephone001": {
+   "rouge": "textures/props_2fort_telephone001.jpg",
+   "bleu": "textures/props_2fort_telephone001.jpg",
+   "degrade": null,
+   "oeil": false,
+   "phong": 1.0,
+   "exposant": 150.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

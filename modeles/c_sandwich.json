@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "c_sandwich_c_sandwich": {
+   "rouge": "textures/c_items_c_sandwich.jpg",
+   "bleu": "textures/c_items_c_sandwich.jpg",
+   "degrade": null,
+   "oeil": false,
+   "phong": 1.0,
+   "exposant": 10.0,
+   "lisere": 1.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

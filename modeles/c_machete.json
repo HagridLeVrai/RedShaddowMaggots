@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "c_machete_v_machete": {
+   "rouge": "textures/v_machete_v_machete.jpg",
+   "bleu": "textures/v_machete_v_machete.jpg",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 10.0,
+   "exposant": 25.0,
+   "lisere": 1.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "w_grenade_grenadelauncher_w_grenade_red": {
+   "rouge": "textures/w_grenade_grenadelauncher_w_grenade_red.png",
+   "bleu": "textures/w_grenade_grenadelauncher_w_grenade_blue.png",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 5.0,
+   "exposant": 35.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": true
+  }
+ }
+}

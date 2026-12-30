@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "traffic_cone_traffic_cone": {
+   "rouge": "textures/pyro_traffic_cone.png",
+   "bleu": "textures/pyro_traffic_cone.png",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 2.0,
+   "exposant": 50.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

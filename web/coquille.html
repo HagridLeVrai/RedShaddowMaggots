@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Project Mercenaries</title>
+<meta name="claude:search" content="Playable prototype of a turn-based 3D fighting game, a free Team Fortress 2 fan game. Pick three fighters among thirty, including twenty-one goofy stretched freaks wearing absurd items, then attack and block by pressing at the right moment. Real TF2 maps, two bosses, red and blue teams, English interface.">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<style>
+:root{color-scheme:dark;--creme:#ebe2ca;--rouge:#b8383b;--brun:#2a2420}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--brun);color:var(--creme);font:17px/1.5 system-ui,sans-serif;overflow:hidden;touch-action:none}
+canvas{display:block;position:fixed;inset:0;outline:none}
+#ecran{position:fixed;inset:0;background:#8a4a34 url(affiche.jpg) center 62%/cover;display:flex;flex-direction:column;justify-content:space-between}
+header{padding:clamp(16px,4vh,44px) clamp(16px,4vw,56px);text-shadow:0 2px 0 #2a2420cc}
+h1{margin:0;font-size:clamp(32px,6vw,60px);line-height:1.05;font-weight:900}
+header p{margin:6px 0 0;font-size:clamp(16px,2vw,21px);font-weight:600}
+footer{background:#2a2420f0;padding:16px clamp(16px,4vw,56px);display:flex;gap:12px 32px;align-items:center;flex-wrap:wrap}
+footer p{margin:0;flex:1 1 320px;font-size:14px}
+#aller{flex:none;position:relative;overflow:hidden;min-width:240px;min-height:56px;border:0;border-radius:6px;background:#4a4038;color:var(--creme);font:800 22px system-ui,sans-serif;cursor:pointer}
+#aller:disabled{cursor:default}
+#muet{flex:none;min-height:44px;padding:0 4px;border:0;background:none;color:var(--creme);font:600 16px system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+#muet:disabled{opacity:.4;cursor:default}
+#aller:focus-visible,#muet:focus-visible{outline:3px solid #f0c24b;outline-offset:3px}
+#jauge{position:absolute;inset:0 auto 0 0;width:0;background:var(--rouge)}
+#mot{position:relative}
+</style>
+</head>
+<body>
+<canvas id="canvas" tabindex="0">This browser cannot display the game.</canvas>
+<div id="ecran">
+  <header><h1>Project Mercenaries</h1><p>Eighteen freaks, nine real mercenaries, two bosses, three TF2 maps</p></header>
+  <footer>
+    <button id="aller" disabled><span id="jauge"></span><span id="mot">Loading…</span></button>
+    <button id="muet" disabled>Play muted</button>
+    <p>Free, unofficial fan game. Team Fortress 2, its characters, maps, voices and music belong to Valve. Freaks inspired by the videos of Eltorro64Rus and STBlackST. Best in landscape.</p>
+  </footer>
+</div>
+<script src="$GODOT_URL"></script>
+<script>
+{
+const config = $GODOT_CONFIG;
+const $ = i => document.getElementById(i);
+const DONNEES = 'donnees.pck'; // sons et cartes, ouverts par vue/donnees.gd
+config.fileSizes[DONNEES] = OCTETS_DES_DONNEES;
+const total = Object.values(config.fileSizes).reduce((a, b) => a + b, 0);
+
+// Le moteur voyage compressé (9 Mo au lieu de 32). Il est déplié ici, sauf si le navigateur l'a déjà fait.
+const demander = window.fetch.bind(window);
+window.fetch = async (adresse, ...reste) => {
+  if (!String(adresse).endsWith('.wasm')) return demander(adresse, ...reste);
+  const reponse = await demander(adresse + '.gz', ...reste);
+  if (!reponse.ok) return reponse;
+  const lecteur = reponse.body.getReader();
+  const debut = await lecteur.read();
+  const flux = new ReadableStream({
+    start(c) { c.enqueue(debut.value); },
+    async pull(c) { const { done, value } = await lecteur.read(); if (done) c.close(); else c.enqueue(value); },
+  });
+  const compresse = debut.value[0] === 0x1f && debut.value[1] === 0x8b;
+  return new Response(compresse ? flux.pipeThrough(new DecompressionStream('gzip')) : flux, { headers: { 'content-type': 'application/wasm' } });
+};
+const echec = e => { $('mot').textContent = 'The game could not be loaded'; $('jauge').style.width = 0; console.error(e); };
+const manque = Engine.getMissingFeatures({threads: $GODOT_THREADS_ENABLED});
+if (manque.length) echec(manque.join('\n'));
+else {
+  let pret = false; // la dernière mesure peut arriver après la fin du chargement : elle ne doit pas effacer « Play »
+  const suivre = n => {
+    if (pret) return;
+    const p = Math.min(100, Math.round(100 * n / total));
+    $('jauge').style.width = p + '%'; $('mot').textContent = p < 100 ? 'Loading ' + p + '%' : 'Getting ready…';
+  };
+  const surveiller = e => { if (!pret) echec(e.reason); }; // le moteur ne signale pas lui-même un échec de démarrage
+  window.addEventListener('unhandledrejection', surveiller);
+  const moteur = new Engine({...config, onProgress: suivre, canvas: $('canvas')});
+  const lancer = (...options) => {
+    $('aller').disabled = $('muet').disabled = true; $('mot').textContent = 'Starting…';
+    setTimeout(() => moteur.start({args: ['--main-pack', config.executable + '.pck', '--', ...options]}).then(() => { $('ecran').remove(); $('canvas').focus(); }, echec), 30);
+  };
+  $('aller').onclick = () => lancer();
+  $('muet').onclick = () => lancer('muet');
+  Promise.all([moteur.init(config.executable), moteur.preloadFile(config.executable + '.pck'), moteur.preloadFile(DONNEES)]).then(() => {
+    pret = true; $('jauge').style.width = '100%'; $('mot').textContent = 'Play'; $('aller').disabled = $('muet').disabled = false;
+  }, echec);
+}
+}
+</script>
+</body>
+</html>

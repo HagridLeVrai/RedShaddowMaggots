@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "barbell_barbell01": {
+   "rouge": "textures/props_gameplay_barbell01.jpg",
+   "bleu": "textures/props_gameplay_barbell01.jpg",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.125,
+   "exposant": 15.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

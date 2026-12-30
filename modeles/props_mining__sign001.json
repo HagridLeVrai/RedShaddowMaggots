@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "sign001_sign001": {
+   "rouge": "textures/props_mining_sign001.jpg",
+   "bleu": "textures/props_mining_sign001.jpg",
+   "degrade": null,
+   "oeil": false,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

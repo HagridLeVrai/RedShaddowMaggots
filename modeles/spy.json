@@ -1,0 +1,64 @@
+{
+ "matieres": {
+  "spy_spy_head_red": {
+   "rouge": "textures/spy_spy_head_red.jpg",
+   "bleu": "textures/spy_spy_head_blue.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "spy_eyeball_l": {
+   "rouge": "textures/shared_eye-iris-blue.png",
+   "bleu": "textures/shared_eye-iris-blue.png",
+   "degrade": "textures/shared_eye_lightwarp.png",
+   "oeil": true,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "spy_eyeball_r": {
+   "rouge": "textures/shared_eye-iris-blue.png",
+   "bleu": "textures/shared_eye-iris-blue.png",
+   "degrade": "textures/shared_eye_lightwarp.png",
+   "oeil": true,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "spy_spy_red": {
+   "rouge": "textures/spy_spy_red.jpg",
+   "bleu": "textures/spy_spy_blue.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

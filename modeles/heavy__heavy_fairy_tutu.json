@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "heavy_fairy_tutu_heavy_fairy_tutu": {
+   "rouge": "textures/heavy_heavy_fairy_tutu_86332b.png",
+   "bleu": "textures/heavy_heavy_fairy_tutu_aae0f7.png",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.0,
+   "exposant": 12.0,
+   "lisere": 3.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

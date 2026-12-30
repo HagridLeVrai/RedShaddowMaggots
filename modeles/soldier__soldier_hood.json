@@ -1,0 +1,34 @@
+{
+ "matieres": {
+  "soldier_hood_soldier_hood_red": {
+   "rouge": "textures/soldier_soldier_hood.jpg",
+   "bleu": "textures/soldier_soldier_hood_blue.jpg",
+   "degrade": "textures/soldier_soldier_hood_warp_red.png",
+   "oeil": false,
+   "phong": 1.0,
+   "exposant": 1.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "soldier_hood_soldier_hood": {
+   "rouge": "textures/soldier_soldier_hood.jpg",
+   "bleu": "textures/soldier_soldier_hood.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

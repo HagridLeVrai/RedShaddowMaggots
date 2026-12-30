@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "orange_cone001_orange_cone001": {
+   "rouge": "textures/props_gameplay_orange_cone001.jpg",
+   "bleu": "textures/props_gameplay_orange_cone001.jpg",
+   "degrade": null,
+   "oeil": false,
+   "phong": 1.0,
+   "exposant": 150.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

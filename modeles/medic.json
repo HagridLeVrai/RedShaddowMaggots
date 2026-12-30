@@ -1,0 +1,79 @@
+{
+ "matieres": {
+  "medic_medic_red": {
+   "rouge": "textures/medic_medic_red_b2b2b2.jpg",
+   "bleu": "textures/medic_medic_blue_a6a6b2.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "medic_medic_head_red": {
+   "rouge": "textures/medic_medic_head.jpg",
+   "bleu": "textures/medic_medic_head.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "medic_eyeball_r": {
+   "rouge": "textures/shared_eye-iris-blue.png",
+   "bleu": "textures/shared_eye-iris-blue.png",
+   "degrade": "textures/shared_eye_lightwarp.png",
+   "oeil": true,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "medic_eyeball_l": {
+   "rouge": "textures/shared_eye-iris-blue.png",
+   "bleu": "textures/shared_eye-iris-blue.png",
+   "degrade": "textures/shared_eye_lightwarp.png",
+   "oeil": true,
+   "phong": 0.0,
+   "exposant": 20.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  },
+  "medic_medic_backpack_red": {
+   "rouge": "textures/medic_medic_backpack_red.jpg",
+   "bleu": "textures/medic_medic_backpack_blue.jpg",
+   "degrade": "textures/pyro_pyro_lightwarp.png",
+   "oeil": false,
+   "phong": 0.3,
+   "exposant": 20.0,
+   "lisere": 2.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": false
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "matieres": {
+  "w_stickybomb_w_stickybomb_red": {
+   "rouge": "textures/w_stickybomb_w_stickybomb_red.png",
+   "bleu": "textures/w_stickybomb_w_stickybomb_blue.png",
+   "degrade": "textures/lightwarps_weapon_lightwarp.png",
+   "oeil": false,
+   "phong": 0.25,
+   "exposant": 5.0,
+   "lisere": 0.0,
+   "melange": false,
+   "additif": false,
+   "decoupe": false,
+   "deux_faces": false,
+   "lumineux": false,
+   "braise": true
+  }
+ }
+}
